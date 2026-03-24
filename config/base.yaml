@@ -1,0 +1,73 @@
+model:
+  A: 1.4
+  k_a: 12.0
+  Ncrit: 0.60
+  p: 2.0
+  eps: 0.03
+  beta: 0.8
+  gamma: 0.7
+
+dynamics:
+  c_balance: 0.08
+  cN2: 0.05
+  c_shield: 0.5
+  c_relax: 0.04
+  cD: 0.0
+  cu: 0.12
+  du: 0.08
+  da: 0.035
+  dloss: 0.04
+  d_overN: 0.025
+  lambda_deg: 0.14
+  eu: 0.035
+  eu2: 0.12
+  ea: 0.02
+
+noise:
+  sigma_a: 0.018
+  sigma_n: 0.012
+  pulse_amp: 0.025
+  pulse_freq: 0.40
+
+limits:
+  a_crit: 1.10
+  a_safe: 0.35
+  D_safe: 0.45
+  E_min: 0.08
+  N_max: 1.35
+  a_max: 2.5
+  D_max: 1.5
+  E_max: 2.0
+
+control:
+  u_min: -0.2
+  u_max: 1.5
+  num_actions: 101
+  fallback_action: 0.0
+
+scoring:
+  w_s: 0.8
+  w_a: 4.2
+  w_d: 1.0
+  w_e: 0.00001
+  w_risk: 60.0
+  w_margin: 0.6
+  score_threshold: -8.0
+  meltdown_penalty: 100000.0
+  keep_top_cce: 10
+
+budgets:
+  max_evals_bruteforce: 101
+  max_evals_cce: 25
+
+episode:
+  E0: 2.0
+  a0: 0.30
+  D0: 0.40
+  N0: 0.60
+  T: 100
+  K_stable: 6
+
+lookahead_depth: 3
+lookahead_discount: 0.90
+branch_width: 3

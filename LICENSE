@@ -1,0 +1,56 @@
+CCE-Fusion-MVP Research License v1.0
+
+Copyright (c) 2026 Zhengis Tileubay
+All rights reserved.
+
+Patent status notice:
+Certain methods, architectures, and algorithmic principles described in this repository may be the subject of filed or pending patent applications, including PCT/KZ2026/000001 (filed January 5, 2026; priority date July 9, 2025).
+
+1. Scope
+
+This software, source code, and accompanying documentation are made available for scientific, research, educational, and non-commercial evaluation purposes only.
+
+2. Permitted uses
+
+You may:
+
+- view and study the source code;
+- clone and fork the repository;
+- use, reproduce, and modify the code for non-commercial research and educational purposes;
+- publish research results based on this repository, provided that appropriate attribution to the author is given;
+- share unmodified or modified copies for non-commercial research and educational purposes, provided that this license and attribution are retained.
+
+3. Restrictions
+
+You may not, without prior written permission from the copyright holder:
+
+- use this software or its derivatives for commercial purposes;
+- integrate this software or its derivatives into commercial products or services;
+- provide paid access to this software, its derivatives, or services substantially based on it;
+- sublicense, sell, assign, or otherwise transfer rights to this software to third parties for commercial exploitation;
+- use the patented or patent-pending methods, algorithms, or architectures described in this repository for commercial implementation.
+
+4. Patent rights
+
+No patent license is granted under this license, whether express or implied.
+
+Any commercial use of methods, algorithms, architectures, or implementations related to the Combinatorial Compression Engine (CCE) or associated ΔN–ΔD-based control logic requires a separate written license agreement.
+
+5. Attribution
+
+Any permitted use of this repository or results derived from it must include attribution to:
+
+Zhengis Tileubay
+
+6. Disclaimer
+
+This software is provided “as is”, without warranty of any kind, express or implied, including but not limited to warranties of functionality, merchantability, fitness for a particular purpose, or non-infringement.
+
+The author shall not be liable for any claim, damages, or other liability arising from the use of the software or associated materials.
+
+7. Contact
+
+For commercial licensing, collaboration, or extended-use inquiries, contact:
+
+Zhengis Tileubay
+zhenis.tleubay@gmail.com
