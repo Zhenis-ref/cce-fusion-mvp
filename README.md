@@ -100,3 +100,9 @@ run_stress_test.py
 This repository is source-available for research, educational, and non-commercial use only.
 Commercial use requires a separate written agreement with the author.
 See `LICENSE` and `PATENT_NOTICE.md` for details.
+
+## Citation and archive
+
+Zenodo DOI for this release:
+
+[https://doi.org/10.5281/zenodo.19202117](https://doi.org/10.5281/zenodo.19202117)
